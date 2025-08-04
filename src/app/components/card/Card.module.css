@@ -1,0 +1,39 @@
+.image {
+	cursor: pointer;
+}
+.image {
+	height: 100%;
+}
+
+.game-container {
+	border-radius: 8px;
+	overflow: hidden;
+	width: 200px;
+	height: 270px;
+}
+
+.play-game {
+	font-size: 1.3em;
+	font-weight: 500;
+	position: relative;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	color: white;
+}
+
+.play-game-overlay {
+	background-color: rgba(0, 0, 0, 0.6);
+	opacity: 0;
+	position: relative;
+	text-align: center;
+	top: -50%;
+	left: 50%;
+	height: 100%;
+	transform: translate(-50%, -50%);
+}
+
+.play-game-overlay:hover {
+	opacity: 100%;
+	cursor: pointer;
+}

@@ -1,0 +1,23 @@
+.game-container {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	margin: 24px;
+	align-items: center;
+	/* max-width: 600px; */
+}
+
+.content {
+	width: 90%;
+	max-width: 600px;
+}
+
+.game-not-found,
+.game-loading {
+	width: 30vw;
+	min-width: 50%;
+	max-width: 400px;
+	font-size: 1.3em;
+	font-weight: 600;
+	margin: auto;
+}

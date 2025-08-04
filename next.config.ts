@@ -1,7 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+	/* config options here */
 };
 
+module.exports = {
+	images: {
+		remotePatterns: [
+			new URL("http://www.slothino.com/wp-content/uploads/sites/**"),
+		],
+	},
+};
 export default nextConfig;

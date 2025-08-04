@@ -1,0 +1,18 @@
+.game-entries {
+	display: flex;
+	gap: 8px;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: center;
+	margin: 4px auto;
+	max-width: 2000px;
+}
+
+.game-not-found,
+.game-loading {
+	width: 30vw;
+	min-width: 50%;
+	max-width: 400px;
+	font-size: 1.3em;
+	font-weight: 600;
+}

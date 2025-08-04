@@ -1,0 +1,21 @@
+.title {
+	font-size: 1.5em;
+	font-weight: 700;
+	text-align: center;
+	margin: 24px 0;
+}
+
+.input {
+	margin: auto;
+	width: 30vw;
+	min-width: 50%;
+	max-width: 400px;
+	border: 1px black solid;
+	margin: 8px auto;
+}
+
+.container {
+	justify-content: center;
+	display: flex;
+	flex-direction: column;
+}
